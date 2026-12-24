@@ -10,6 +10,14 @@
 
 A one-page A4 resume with a small square photo for hospital administrators and senior healthcare managers. Registrations and accreditation come first, then a facility scale strip with beds, departments and staff, followed by the profile, roles and education. Section titles are in an elegant serif in soft rosewood on a thin rule. Hide the photo and the header closes up on its own. Easy for applicant tracking systems and clear in black and white.
 
+## Who this is for
+
+A one-page A4 resume with a small square photo for hospital administrators and senior healthcare managers.
+
+## Keywords
+
+Ward resume template, Ward resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
